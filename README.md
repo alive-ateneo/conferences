@@ -11,7 +11,7 @@
 
 All quarters retain the December 2026–February 2027 submission-deadline window. Each file distinguishes independently supported historical or publication-series Scopus coverage from unconfirmed 2027 indexing, and records exclusions or missing evidence.
 
-Conference target files are maintained locally and excluded from Git. Their links work only when the corresponding files are present in your checkout.
+Conference target files are included in this repository and linked above by quarter.
 
 ## Categories
 
